@@ -7,7 +7,7 @@ A collaborative project demonstrating Git and GitHub version control.
 ## Contributors
 
 - Partner A: LEONEL AKEMBOM (sweetboywilliams70-web)
-- Partner B: Partner's Name (kenfack veron)
+- Partner B: (kenfack veron)
 
 How to Clone This Project
 
